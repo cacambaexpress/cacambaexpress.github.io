@@ -476,7 +476,7 @@
                 <a href="#modelos">Caçambas</a>
                 <a href="#como-funciona">Como funciona</a>
                 <a href="#contato-whats">Fale conosco</a>
-                <a href="https://wa.me/5521969118977?text=Olá!%20Gostaria%20de%20um%20orçamento%20para%20alugar%20uma%20caçamba." target="_blank" class="btn-contato"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+                <a href="https://wa.me/551320150227?text=Olá!%20Gostaria%20de%20um%20orçamento%20para%20alugar%20uma%20caçamba." target="_blank" class="btn-contato"><i class="fab fa-whatsapp"></i> WhatsApp</a>
             </div>
         </div>
     </div>
@@ -490,7 +490,7 @@
                 <h1>Aluguel de caçambas para entulho com agilidade e segurança</h1>
                 <p>Atendemos obras, reformas, limpezas e muito mais. Entrega e retirada no prazo, sem complicação.</p>
                 <div class="hero-buttons">
-                    <a href="https://wa.me/5521969118977?text=Olá!%20Quero%20alugar%20uma%20caçamba%20e%20gostaria%20de%20informações." target="_blank" class="btn-primario"><i class="fab fa-whatsapp"></i> Falar no WhatsApp</a>
+                    <a href="https://wa.me/551320150227?text=Olá!%20Quero%20alugar%20uma%20caçamba%20e%20gostaria%20de%20informações." target="_blank" class="btn-primario"><i class="fab fa-whatsapp"></i> Falar no WhatsApp</a>
                     <a href="#modelos" class="btn-secundario"><i class="fas fa-truck"></i> Ver modelos</a>
                 </div>
             </div>
@@ -556,11 +556,11 @@
                 <i class="fab fa-whatsapp"></i>
                 <h3>Fale direto com a gente</h3>
                 <p>Atendimento rápido e personalizado. Tire suas dúvidas, peça um orçamento sem compromisso ou agende sua caçamba agora mesmo.</p>
-                <a href="https://wa.me/5521969118977?text=Olá!%20Gostaria%20de%20informações%20sobre%20o%20aluguel%20de%20caçambas." target="_blank" class="btn-whatsapp">
+                <a href="https://wa.me/551320150227?text=Olá!%20Gostaria%20de%20informações%20sobre%20o%20aluguel%20de%20caçambas." target="_blank" class="btn-whatsapp">
                     <i class="fab fa-whatsapp"></i> Chamar no WhatsApp
                 </a>
                 <div class="telefone-destaque">
-                    <i class="fas fa-phone-alt"></i> (21) 96911-8977
+                    <i class="fas fa-phone-alt"></i> (13) 2015-0227
                 </div>
                 <p style="margin-top: 20px; font-size: 0.9rem;">*Clique no botão ou ligue para atendimento comercial</p>
             </div>
@@ -574,7 +574,7 @@
             <div>
                 <div class="footer-logo"><i class="fas fa-dumpster"></i> Caçamba Express</div>
                 <p style="margin-top: 12px;">Aluguel de caçambas com responsabilidade ambiental e pontualidade.</p>
-                <p style="margin-top: 10px;"><i class="fab fa-whatsapp"></i> <strong>(21) 96911-8977</strong> | <i class="far fa-clock"></i> Seg-Sáb 7h-19h</p>
+                <p style="margin-top: 10px;"><i class="fab fa-whatsapp"></i> <strong>(13) 2015-0227</strong> | <i class="far fa-clock"></i> Seg-Sáb 7h-19h</p>
             </div>
             <div class="footer-links">
                 <strong>Links úteis</strong>
@@ -584,9 +584,9 @@
             </div>
             <div class="footer-links">
                 <strong>Atendimento</strong>
-                <a href="https://wa.me/5521969118977" target="_blank"><i class="fab fa-whatsapp"></i> (21) 96911-8977</a>
+                <a href="https://wa.me/551320150227" target="_blank"><i class="fab fa-whatsapp"></i> (13) 2015-0227</a>
                 <a href="mailto:contato@cacambaexpress.com.br"><i class="far fa-envelope"></i> contato@cacambaexpress.com.br</a>
-                <span><i class="fas fa-map-marker-alt"></i> Rio de Janeiro - RJ</span>
+                <span><i class="fas fa-map-marker-alt"></i> São Paulo - SP</span>
             </div>
         </div>
         <!-- Destaque: Atendemos todo o Brasil -->
@@ -610,13 +610,13 @@
 </div>
 
 <script>
+    // Número de WhatsApp atualizado: (13) 2015-0227
+    const whatsappNumber = '551320150227';
+
     // Todos os botões dos cards abrem o WhatsApp com mensagem personalizada
     const botoesCards = document.querySelectorAll('.btn-card');
     const modal = document.getElementById('modalConfirm');
     const closeModalBtn = document.getElementById('closeModalBtn');
-
-    // Número de WhatsApp atualizado: (21) 96911-8977
-    const whatsappNumber = '5521969118977';
 
     // Função para redirecionar ao WhatsApp com texto pré-definido
     function redirectToWhatsApp(modelo) {
@@ -658,12 +658,12 @@
         }
     });
     
-    // Garantir que todos os links do WhatsApp tenham o número correto (21) 96911-8977
+    // Garantir que todos os links do WhatsApp tenham o número correto (13) 2015-0227
     const allWhatsLinks = document.querySelectorAll('a[href*="wa.me"], a[href*="whatsapp"]');
     allWhatsLinks.forEach(link => {
         let href = link.getAttribute('href');
         if(href && (href.includes('wa.me') || href.includes('api.whatsapp'))) {
-            // Substituir qualquer número pelo novo (21) 96911-8977
+            // Substituir qualquer número pelo novo (13) 2015-0227
             let newHref = href.replace(/wa.me\/\d+/, `wa.me/${whatsappNumber}`);
             newHref = newHref.replace(/api.whatsapp.com\/send\?phone=\d+/, `api.whatsapp.com/send?phone=${whatsappNumber}`);
             link.setAttribute('href', newHref);
